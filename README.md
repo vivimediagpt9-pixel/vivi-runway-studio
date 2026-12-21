@@ -1,2 +1,8 @@
-# vivi-runway-studio
-RunwayML bản application desktop, có tự động hóa thông qua ComfyUI - Phá triển bởi Vũ Khương Duy @ Vivi Media 2026
+# ViVi Runway Studio
+Ứng dụng desktop hỗ trợ đội ngũ ViVi tạo video AI và tự động hóa quy trình làm việc với ComfyUI.
+
+## Người phát triển
+Vũ Khương Duy — ViVi Media, 2026.
+
+## Sử dụng
+Ứng dụng nội bộ của công ty dành cho nhân viên được cấp tài khoản. 
